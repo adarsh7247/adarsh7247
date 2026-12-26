@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0f172a&height=220&section=header&text=Adarsh%20Vishwakarma&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=BTech%20AI%20%26%20Data%20Science%20%7C%20RAG%20%26%20Agentic%20AI%20Builder&descSize=17&descAlignY=58&descColor=93c5fd" width="100%" alt="Adarsh Vishwakarma — BTech AI and Data Science, RAG and Agentic AI Builder" />
+</p>
+
+<p align="center">
   <a href="https://github.com/adarsh7247">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1000&color=2563EB&center=true&vCenter=true&width=700&height=45&lines=Hi+there!+I'm+Adarsh+Vishwakarma;BTech+AI+%26+Data+Science+%2727;Building+RAG+%26+Agentic+AI+Apps;Python+%7C+LangChain+%7C+FastAPI" alt="Typing SVG" />
   </a>
@@ -44,6 +48,7 @@
   <tr>
     <td width="50%" align="center" style="padding: 16px;">
       <h3>InsightLens — AI Data Analyst Agent</h3>
+      <p><img src="https://raw.githubusercontent.com/adarsh7247/Insightlens/main/demo.gif" width="100%" alt="InsightLens demo" /></p>
       <p>Upload CSV data and ask questions in Hindi, Hinglish or English. The agent converts questions into SELECT-only SQL on SQLite and returns tables, charts and a report. Long questions are planned and completed step by step.</p>
       <p><sub>Next.js · FastAPI · SQLite · Gemini · Groq</sub></p>
       <p>
@@ -54,6 +59,7 @@
     </td>
     <td width="50%" align="center" style="padding: 16px;">
       <h3>RailVision AI — Railway RAG Assistant</h3>
+      <p><img src="https://raw.githubusercontent.com/adarsh7247/railvision-ai-frontend/main/demo.gif" width="100%" alt="RailVision AI demo" /></p>
       <p>A RAG assistant that answers Indian Railways passenger queries from railway documents. Documents are chunked, embedded and stored in Chroma; matching chunks are retrieved and Gemini generates the answer.</p>
       <p><sub>LangChain · Gemini · Chroma · Django REST · Next.js · PostgreSQL</sub></p>
       <p>
@@ -108,6 +114,10 @@
 <p align="center">
   <img src="https://github-readme-stats-fast.vercel.app/api?username=adarsh7247&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats" />
   <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=adarsh7247&layout=compact&theme=default&hide_border=true" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=adarsh7247&theme=default&hide_border=true" alt="GitHub Streak" />
 </p>
 
 <h2 align="center">Let's Connect</h2>
