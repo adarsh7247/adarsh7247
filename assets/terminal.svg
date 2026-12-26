@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="300" viewBox="0 0 860 300" role="img" aria-label="Terminal: who is Adarsh — final-year BTech AI and Data Science student building RAG and agentic AI apps, open to internships">
+  <rect x="2" y="2" width="856" height="296" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <rect x="2" y="2" width="856" height="44" rx="14" fill="#161b22"/>
+  <rect x="2" y="32" width="856" height="14" fill="#161b22"/>
+  <circle cx="34" cy="24" r="8" fill="#f85149"/>
+  <circle cx="62" cy="24" r="8" fill="#d29922"/>
+  <circle cx="90" cy="24" r="8" fill="#3fb950"/>
+  <text x="430" y="30" text-anchor="middle" font-family="Consolas, monospace" font-size="16" fill="#8b949e">adarsh@github: ~</text>
+  <g font-family="Consolas, monospace" font-size="19">
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.4s" begin="0.3s" fill="freeze"/>
+      <text x="34" y="92" fill="#3fb950">$</text>
+      <text x="62" y="92" fill="#e6edf3">whoami</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.4s" begin="1s" fill="freeze"/>
+      <text x="34" y="128" fill="#79c0ff">Adarsh Vishwakarma — final-year BTech, AI &amp; Data Science (2027)</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.4s" begin="1.7s" fill="freeze"/>
+      <text x="34" y="168" fill="#3fb950">$</text>
+      <text x="62" y="168" fill="#e6edf3">ls projects/</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.4s" begin="2.4s" fill="freeze"/>
+      <text x="34" y="204" fill="#d2a8ff">InsightLens/</text>
+      <text x="210" y="204" fill="#d2a8ff">RailVision-AI/</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.4s" begin="3.1s" fill="freeze"/>
+      <text x="34" y="244" fill="#3fb950">$</text>
+      <text x="62" y="244" fill="#e6edf3">status</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.4s" begin="3.8s" fill="freeze"/>
+      <text x="34" y="280" fill="#ffa657">Open to AI/ML/Data internships and fresher roles</text>
+      <rect x="640" y="262" width="11" height="22" fill="#e6edf3">
+        <animate attributeName="opacity" values="1;0;1" dur="1s" begin="3.8s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+</svg>
