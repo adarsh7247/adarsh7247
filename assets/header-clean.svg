@@ -1,23 +1,86 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Adarsh Vishwakarma — final-year AI and Data Science student building RAG and agentic AI applications">
-  <rect width="1200" height="320" fill="#0f172a"/>
-  <rect x="72" y="56" width="54" height="6" rx="3" fill="#2dd4bf"/>
-  <text x="72" y="128" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="700" fill="#f8fafc">Adarsh Vishwakarma</text>
-  <text x="74" y="176" font-family="Segoe UI, Arial, sans-serif" font-size="26" fill="#cbd5e1">Final-year AI &amp; Data Science student building RAG and agentic AI apps</text>
-  <g font-family="Segoe UI, Arial, sans-serif" font-size="19" fill="#e2e8f0">
-    <rect x="74" y="212" width="150" height="42" rx="21" fill="none" stroke="#2dd4bf" stroke-width="1.6"/>
-    <text x="149" y="240" text-anchor="middle">RAG Systems</text>
-    <rect x="240" y="212" width="140" height="42" rx="21" fill="none" stroke="#38bdf8" stroke-width="1.6"/>
-    <text x="310" y="240" text-anchor="middle">Agentic AI</text>
-    <rect x="396" y="212" width="110" height="42" rx="21" fill="none" stroke="#2dd4bf" stroke-width="1.6"/>
-    <text x="451" y="240" text-anchor="middle">Python</text>
-    <rect x="522" y="212" width="150" height="42" rx="21" fill="none" stroke="#38bdf8" stroke-width="1.6"/>
-    <text x="597" y="240" text-anchor="middle">LangChain</text>
-    <rect x="688" y="212" width="130" height="42" rx="21" fill="none" stroke="#2dd4bf" stroke-width="1.6"/>
-    <text x="753" y="240" text-anchor="middle">FastAPI</text>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#020617">
+        <animate attributeName="stop-color" values="#020617;#082f3a;#020617" dur="18s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="0.55" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#082f3a">
+        <animate attributeName="stop-color" values="#082f3a;#0b1e3a;#082f3a" dur="18s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#38bdf8" stroke-width="0.6" opacity="0.12"/>
+    </pattern>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+  <circle cx="1050" cy="20" r="175" fill="#1d4ed8" opacity="0.32">
+    <animate attributeName="r" values="175;200;175" dur="16s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="1050;1010;1050" dur="20s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1150" cy="290" r="135" fill="#0d9488" opacity="0.28">
+    <animate attributeName="r" values="135;155;135" dur="18s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="60" cy="315" r="145" fill="#2563eb" opacity="0.22">
+    <animate attributeName="r" values="145;165;145" dur="17s" repeatCount="indefinite"/>
+  </circle>
+  <g stroke="#38bdf8" stroke-width="1.3" opacity="0.5" stroke-dasharray="6 7">
+    <line x1="930" y1="70" x2="1010" y2="135"/>
+    <line x1="1010" y1="135" x2="1095" y2="80"/>
+    <line x1="1010" y1="135" x2="1065" y2="220"/>
+    <line x1="930" y1="70" x2="950" y2="195"/>
+    <line x1="950" y1="195" x2="1065" y2="220"/>
+    <animate attributeName="stroke-dashoffset" values="0;-156" dur="16s" repeatCount="indefinite"/>
   </g>
-  <circle cx="1085" cy="96" r="52" fill="none" stroke="#2dd4bf" stroke-width="2" opacity="0.55"/>
-  <circle cx="1085" cy="96" r="32" fill="none" stroke="#38bdf8" stroke-width="2" opacity="0.45"/>
-  <circle cx="1085" cy="96" r="8" fill="#2dd4bf"/>
-  <line x1="1085" y1="148" x2="1085" y2="228" stroke="#334155" stroke-width="2"/>
-  <circle cx="1085" cy="242" r="7" fill="#38bdf8"/>
+  <g fill="#7dd3fc" filter="url(#glow)">
+    <circle cx="930" cy="70" r="6"><animate attributeName="opacity" values="1;0.3;1" dur="7s" repeatCount="indefinite"/></circle>
+    <circle cx="1010" cy="135" r="9"><animate attributeName="opacity" values="0.35;1;0.35" dur="8s" repeatCount="indefinite"/></circle>
+    <circle cx="1095" cy="80" r="6"><animate attributeName="opacity" values="1;0.3;1" dur="7.5s" repeatCount="indefinite"/></circle>
+    <circle cx="1065" cy="220" r="7"><animate attributeName="opacity" values="0.35;1;0.35" dur="8.5s" repeatCount="indefinite"/></circle>
+    <circle cx="950" cy="195" r="5"><animate attributeName="opacity" values="1;0.3;1" dur="6.5s" repeatCount="indefinite"/></circle>
+  </g>
+  <rect x="72" y="56" width="0" height="6" rx="3" fill="#2dd4bf" filter="url(#glow)">
+    <animate attributeName="width" values="0;54" dur="2.4s" begin="0.4s" fill="freeze"/>
+  </rect>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1" dur="2.6s" begin="0.6s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" values="0 14;0 0" dur="2.6s" begin="0.6s" fill="freeze"/>
+    <text x="72" y="128" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="700" fill="#f8fafc">Adarsh Vishwakarma</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1" dur="2.6s" begin="1.6s" fill="freeze"/>
+    <text x="74" y="176" font-family="Segoe UI, Arial, sans-serif" font-size="26" fill="#cbd5e1">Final-year AI &amp; Data Science student building RAG and agentic AI apps</text>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="19" fill="#e2e8f0">
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="1.8s" begin="2.6s" fill="freeze"/>
+      <rect x="74" y="212" width="150" height="42" rx="21" fill="none" stroke="#2dd4bf" stroke-width="1.6"/>
+      <text x="149" y="240" text-anchor="middle">RAG Systems</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="1.8s" begin="3.4s" fill="freeze"/>
+      <rect x="240" y="212" width="140" height="42" rx="21" fill="none" stroke="#38bdf8" stroke-width="1.6"/>
+      <text x="310" y="240" text-anchor="middle">Agentic AI</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="1.8s" begin="4.2s" fill="freeze"/>
+      <rect x="396" y="212" width="110" height="42" rx="21" fill="none" stroke="#2dd4bf" stroke-width="1.6"/>
+      <text x="451" y="240" text-anchor="middle">Python</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="1.8s" begin="5s" fill="freeze"/>
+      <rect x="522" y="212" width="150" height="42" rx="21" fill="none" stroke="#38bdf8" stroke-width="1.6"/>
+      <text x="597" y="240" text-anchor="middle">LangChain</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="1.8s" begin="5.8s" fill="freeze"/>
+      <rect x="688" y="212" width="130" height="42" rx="21" fill="none" stroke="#2dd4bf" stroke-width="1.6"/>
+      <text x="753" y="240" text-anchor="middle">FastAPI</text>
+    </g>
+  </g>
 </svg>
