@@ -1,3 +1,7 @@
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adarsh-vishwakarma-269a10449)
+[![Email](https://img.shields.io/badge/Email-Write_to_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adarsh.vishwakarma.tech@gmail.com)
+[![GitHub followers](https://img.shields.io/github/followers/adarsh7247?style=for-the-badge&logo=github&label=Followers)](https://github.com/adarsh7247)
+
 Final-year BTech student in AI & Data Science from India 🇮🇳, building RAG and agentic AI applications with Python.
 
 **About me**
