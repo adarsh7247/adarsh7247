@@ -19,6 +19,10 @@ Final-year BTech student in Artificial Intelligence & Data Science at AKS Univer
 
 Right now I am looking for AI/ML/Data internships and fresher roles where I can work on real products and learn from experienced engineers.
 
+<p align="center">
+  <img src="assets/terminal.svg" width="760" alt="Terminal introduction" />
+</p>
+
 <table width="100%">
   <tr>
     <td width="33%" align="center">
@@ -81,6 +85,10 @@ Built the SkillHat learning platform at Satna Incubation Center. Frontend in Nex
 <p align="center">
   <img src="https://github-readme-stats-fast.vercel.app/api?username=adarsh7247&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
   <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=adarsh7247&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=adarsh7247&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution activity graph" />
 </p>
 
 <p align="center">
