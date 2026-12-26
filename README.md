@@ -3,11 +3,14 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/adarsh-vishwakarma-269a10449">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:adarsh.vishwakarma.tech@gmail.com">adarsh.vishwakarma.tech@gmail.com</a>
-  &nbsp;·&nbsp;
-  Satna, India
+  <a href="https://www.linkedin.com/in/adarsh-vishwakarma-269a10449">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:adarsh.vishwakarma.tech@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <img src="https://img.shields.io/badge/Satna%2C_India-111827?style=flat-square&logo=googlemaps&logoColor=white" alt="Satna, India" />
+  <img src="https://img.shields.io/badge/Open_to-AI%2FML%2FData_Internships-16a34a?style=flat-square" alt="Open to AI/ML/Data internships" />
 </p>
 
 ## About
@@ -16,19 +19,45 @@ Final-year BTech student in Artificial Intelligence & Data Science at AKS Univer
 
 Right now I am looking for AI/ML/Data internships and fresher roles where I can work on real products and learn from experienced engineers.
 
+<table width="100%">
+  <tr>
+    <td width="33%" align="center">
+      <h3>RAG Systems</h3>
+      <p>Chunking, embeddings, vector search and grounded answers from real documents.</p>
+    </td>
+    <td width="33%" align="center">
+      <h3>Agentic AI</h3>
+      <p>Agents that plan a task, use tools and APIs, and finish it step by step.</p>
+    </td>
+    <td width="33%" align="center">
+      <h3>Data Products</h3>
+      <p>Full-stack apps that turn raw data into tables, charts and clear reports.</p>
+    </td>
+  </tr>
+</table>
+
 ## Projects
 
 ### [InsightLens — AI Data Analyst Agent](https://github.com/adarsh7247/Insightlens)
 
 Upload CSV files and ask questions in plain language. InsightLens writes SELECT-only SQL, runs it on SQLite, and returns tables, charts and a written report. For longer questions the agent makes a plan and works through it step by step.
 
-`Next.js` `FastAPI` `SQLite` `Gemini` `Groq`
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
 
 ### [RailVision AI — Railway RAG Assistant](https://github.com/adarsh7247/railvision-ai-frontend)
 
 Answers Indian Railways passenger queries from railway documents. Documents are chunked and embedded into Chroma; the closest chunks are retrieved and Gemini writes the answer from them.
 
-`LangChain` `Gemini` `Chroma` `Django REST` `Next.js` `PostgreSQL`
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Chroma](https://img.shields.io/badge/Chroma-111827?style=flat-square)
+![Django](https://img.shields.io/badge/Django_REST-092E20?style=flat-square&logo=django&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
 ## Experience
 
@@ -50,8 +79,8 @@ Built the SkillHat learning platform at Satna Incubation Center. Frontend in Nex
 ## GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=adarsh7247&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=adarsh7247&layout=compact&theme=default&hide_border=true" alt="Top Languages" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=adarsh7247&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=adarsh7247&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
 <p align="center">
