@@ -1,4 +1,4 @@
-<img src="assets/header-clean.svg" width="100%" alt="Adarsh Vishwakarma — final-year AI and Data Science student building RAG and agentic AI applications" />
+<img src="assets/header-clean.svg?v=2" width="100%" alt="Adarsh Vishwakarma — final-year AI and Data Science student building RAG and agentic AI applications" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=800&color=2DD4BF&center=true&vCenter=true&width=700&lines=Python;LangChain;RAG+Systems;Agentic+AI;FastAPI;Next.js;React;Django;PostgreSQL;SQLite;SQL;Gemini;Chroma;scikit-learn;pandas;TypeScript;JavaScript;Tailwind+CSS;Git;GitHub" alt="Skills typing animation" />
