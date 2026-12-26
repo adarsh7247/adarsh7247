@@ -20,15 +20,11 @@ Right now I am looking for AI/ML/Data internships and fresher roles where I can 
 
 ### [InsightLens — AI Data Analyst Agent](https://github.com/adarsh7247/Insightlens)
 
-<img src="https://raw.githubusercontent.com/adarsh7247/Insightlens/main/demo.gif" width="100%" alt="InsightLens demo" />
-
 Upload CSV files and ask questions in plain language. InsightLens writes SELECT-only SQL, runs it on SQLite, and returns tables, charts and a written report. For longer questions the agent makes a plan and works through it step by step.
 
 `Next.js` `FastAPI` `SQLite` `Gemini` `Groq`
 
 ### [RailVision AI — Railway RAG Assistant](https://github.com/adarsh7247/railvision-ai-frontend)
-
-<img src="https://raw.githubusercontent.com/adarsh7247/railvision-ai-frontend/main/demo.gif" width="100%" alt="RailVision AI demo" />
 
 Answers Indian Railways passenger queries from railway documents. Documents are chunked and embedded into Chroma; the closest chunks are retrieved and Gemini writes the answer from them.
 
