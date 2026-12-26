@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Adarsh Vishwakarma — AI and Data Science student building RAG and agentic AI applications">
+  <rect width="1200" height="300" fill="#0f172a"/>
+  <rect x="72" y="64" width="54" height="6" rx="3" fill="#2dd4bf"/>
+  <text x="72" y="138" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="700" fill="#f8fafc">Adarsh Vishwakarma</text>
+  <text x="74" y="188" font-family="Segoe UI, Arial, sans-serif" font-size="26" fill="#cbd5e1">AI &amp; Data Science student building RAG and agentic AI apps</text>
+  <text x="74" y="232" font-family="Segoe UI, Arial, sans-serif" font-size="21" fill="#94a3b8">AKS University, Satna · Class of 2027 · Open to AI/ML/Data internships</text>
+  <circle cx="1085" cy="82" r="46" fill="none" stroke="#2dd4bf" stroke-width="2" opacity="0.55"/>
+  <circle cx="1085" cy="82" r="28" fill="none" stroke="#38bdf8" stroke-width="2" opacity="0.45"/>
+  <circle cx="1085" cy="82" r="7" fill="#2dd4bf"/>
+  <line x1="1085" y1="128" x2="1085" y2="205" stroke="#334155" stroke-width="2"/>
+  <circle cx="1085" cy="218" r="6" fill="#38bdf8"/>
+</svg>
