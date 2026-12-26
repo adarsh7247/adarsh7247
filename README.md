@@ -88,10 +88,6 @@ Built the SkillHat learning platform at Satna Incubation Center. Frontend in Nex
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=adarsh7247&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution activity graph" />
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adarsh7247/adarsh7247/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/adarsh7247/adarsh7247/output/github-contribution-grid-snake.svg" />
